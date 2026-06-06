@@ -1,0 +1,16 @@
+[project]
+name = "diffusion-paper-agent"
+version = "1.0.0"
+description = "A lightweight retrieval agent for diffusion-model papers."
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scikit-learn", "rich", "pyyaml"]
+
+[project.scripts]
+diffusion-paper-agent = "paper_agent.cli:main"
+diffusion-paper-agent-ui = "paper_agent.web_app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

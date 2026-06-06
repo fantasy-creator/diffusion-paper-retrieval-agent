@@ -1,0 +1,353 @@
+Diffusion Paper Retrieval Agent - Demo Transcript
+========================================================
+
+Corpus categories:
+- foundation: Diffusion Foundations (106 papers)
+- one_step: One-step / Few-step Diffusion (19 papers)
+- distillation: Diffusion Distillation (30 papers)
+- solver: Diffusion Solver / Scheduler (626 papers)
+- cache: Diffusion Cache / Reuse (219 papers)
+
+Example 1
+--------------------------------------------------------
+Query: Recommend foundational papers for one-step diffusion
+Intent: search
+Router: Diffusion Foundations, One-step / Few-step Diffusion
+Hint: Focused category: Diffusion Foundations, One-step / Few-step Diffusion.
+Results:
+  1. BinaryAttention: One-Bit QK-Attention for Vision and Diffusion Transformers (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.09582
+  2. InstaFlow: One Step is Enough for High-Quality Diffusion-Based Text-to-Image Generation (2023)
+     Category: One-step / Few-step Diffusion
+     Core idea: This paper contributes to one-step and few-step diffusion, with a focus on InstaFlow, rectified flow, one-step generation, text-to-image.
+     Why read: Read it as a 2023 reference for one-step and few-step diffusion, especially for InstaFlow, rectified flow, one-step generation, text-to-image.
+     Link: https://arxiv.org/abs/2309.06380
+  3. Mean Flows for One-step Generative Modeling (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: This paper contributes to one-step and few-step diffusion, with a focus on MeanFlow, mean flow, one-step generation, flow matching.
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for MeanFlow, mean flow, one-step generation, flow matching.
+     Link: http://arxiv.org/abs/2505.13447
+  4. Shortcut Models: A Scalable Approach to Training Diffusion Models for Fast Sampling (2024)
+     Category: One-step / Few-step Diffusion
+     Core idea: This paper contributes to one-step and few-step diffusion, with a focus on shortcut model, step-size conditioning, flow matching, few-step.
+     Why read: Read it as a 2024 reference for one-step and few-step diffusion, especially for shortcut model, step-size conditioning, flow matching, few-step.
+     Link: https://arxiv.org/search/;query=Shortcut+Models+A+Scalable+Approach+to+Training+Diffusion+Models+for+Fast+Sampling&searchtype=all
+  5. Dynamic Chunking Diffusion Transformer (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.06351
+  6. Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: Distribution Matching Distillation (DMD) is a promising score distillation technique that compresses pre-trained teacher diffusion models into efficient one-step or multi-step student generators. Nevertheless, its relian...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2507.18569v1
+
+Example 2
+--------------------------------------------------------
+Query: Which diffusion solver papers should I read first
+Intent: search
+Router: Diffusion Solver / Scheduler
+Hint: Focused category: Diffusion Solver / Scheduler.
+Results:
+  1. Think First, Diffuse Fast: Improving Diffusion Language Model Reasoning via Autoregressive Plan Conditioning (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.13243
+  2. Image Copy Detection for Diffusion Models (2024)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2024 reference for diffusion solvers and schedulers, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2409.19952
+  3. Geometric Autoencoder for Diffusion Models (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.10365
+  4. Reversible Diffusion Decoding for Diffusion Language Models (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2602.00150
+  5. Consistent Diffusion Language Models (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2605.00161
+  6. Prompt Optimization Via Diffusion Language Models (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2602.18449
+  7. Robustness of Watermarking on Text-to-Image Diffusion Models (2024)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2024 reference for diffusion solvers and schedulers, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2408.02035
+  8. Balancing Understanding and Generation in Discrete Diffusion Models (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2602.01362
+
+Example 3
+--------------------------------------------------------
+Query: Compare DDPM DDIM EDM and DPM-Solver
+Intent: compare
+Router: Diffusion Foundations, Diffusion Solver / Scheduler
+Hint: Compare the roles first: foundations define the generative process, solvers change the sampler, distillation trains a faster student, and cache methods reuse intermediate features.
+Results:
+  1. DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps (2022)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on DPM-Solver, ODE solver, few-step sampling, exponential integrator.
+     Why read: Read it as a 2022 reference for diffusion solvers and schedulers, especially for DPM-Solver, ODE solver, few-step sampling, exponential integrator.
+     Link: https://arxiv.org/abs/2206.00927
+  2. DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models (2022)
+     Category: Diffusion Solver / Scheduler
+     Core idea: This paper contributes to diffusion solvers and schedulers, with a focus on DPM-Solver++, guided sampling, classifier-free guidance.
+     Why read: Read it as a 2022 reference for diffusion solvers and schedulers, especially for DPM-Solver++, guided sampling, classifier-free guidance.
+     Link: https://arxiv.org/abs/2211.01095
+  3. Denoising Diffusion Probabilistic Models (2020)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on DDPM, denoising diffusion, variational bound, U-Net.
+     Why read: Read it as a 2020 reference for diffusion-model foundations, especially for DDPM, denoising diffusion, variational bound, U-Net.
+     Link: https://arxiv.org/abs/2006.11239
+  4. Improved Denoising Diffusion Probabilistic Models (2021)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on improved DDPM, learned variance, cosine schedule, likelihood.
+     Why read: Read it as a 2021 reference for diffusion-model foundations, especially for improved DDPM, learned variance, cosine schedule, likelihood.
+     Link: https://arxiv.org/abs/2102.09672
+  5. InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment (2025)
+     Category: Diffusion Solver / Scheduler
+     Core idea: Without using explicit reward, direct preference optimization (DPO) employs paired human preference data to fine-tune generative models, a method that has garnered considerable attention in large language models (LLMs).
+     Why read: Read it as a 2025 reference for diffusion solvers and schedulers, especially for Computer science, Preference, Inversion (geology), Mathematics. (venue/source: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR); source: OpenAlex + Hugging Face Papers)
+     Link: https://doi.org/10.1109/cvpr52734.2025.02666
+  6. Score-Based Density Estimation from Pairwise Comparisons (2026)
+     Category: Diffusion Solver / Scheduler
+     Core idea: We study density estimation from pairwise comparisons, motivated by expert knowledge elicitation and learning from human feedback.
+     Why read: Read it as a 2026 reference for diffusion solvers and schedulers, especially for score-based methods pairwise comparisons density estimation elicitation random utility models tempering, score, ICLR 2026 Poster. (venue/source: ICLR 2026 Poster; source: ICLR 2026 OpenReview)
+     Link: https://openreview.net/forum;id=hYojmwkXwQ
+  7. Personalized Preference Fine-tuning of Diffusion Models (2025)
+     Category: Diffusion Solver / Scheduler
+     Core idea: RLHF techniques like DPO can significantly improve the generation quality of text-to-image diffusion models.
+     Why read: Read it as a 2025 reference for diffusion solvers and schedulers, especially for Computer science, Preference, Diffusion, Physics. (venue/source: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR); source: OpenAlex + Hugging Face Papers)
+     Link: https://doi.org/10.1109/cvpr52734.2025.00751
+  8. Generative Multimodal Pretraining with Discrete Diffusion Timestep Tokens (2025)
+     Category: Diffusion Solver / Scheduler
+     Core idea: Recent endeavors in Multimodal Large Language Models (MLLMs) aim to unify visual comprehension and generation by combining LLM and diffusion models, the state-of-the-art in each task, respectively.
+     Why read: Read it as a 2025 reference for diffusion solvers and schedulers, especially for Computer science, Generative grammar, Artificial intelligence, Diffusion. (venue/source: 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR); source: OpenAlex + Hugging Face Papers)
+     Link: https://doi.org/10.1109/cvpr52734.2025.02434
+
+Example 4
+--------------------------------------------------------
+Query: Find papers about diffusion cache methods
+Intent: search
+Router: Diffusion Cache / Reuse
+Hint: Focused category: Diffusion Cache / Reuse.
+Results:
+  1. SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models (2026)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2602.18993
+  2. Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on dllm, Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for dllm, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2505.21467
+  3. Differentiable Solver Search for Fast Diffusion Sampling (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2505.21114
+  4. Distilling Parallel Gradients for Fast ODE Solvers of Diffusion Models (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2507.14797
+  5. Optimal Stepsize for Diffusion Sampling (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2503.21774
+  6. Guided Diffusion Sampling on Function Spaces with Applications to PDEs (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2505.17004
+
+Example 5
+--------------------------------------------------------
+Query: Build a beginner to advanced reading path for Stable Diffusion foundations
+Intent: roadmap
+Router: Diffusion Foundations
+Hint: Read by year and concept dependency: start with foundations, then move to solver, cache, and distillation papers.
+Results:
+  1. Safe-SD: Safe and Traceable Stable Diffusion with Text Prompt Trigger for Invisible Generative Watermarking (2024)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2024 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2407.13188
+  2. Robust Image Watermarking using Stable Diffusion (2024)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2024 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2401.04247
+  3. High-Resolution Image Synthesis with Latent Diffusion Models (2022)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on LDM, Stable Diffusion, latent diffusion, text-to-image.
+     Why read: Read it as a 2022 reference for diffusion-model foundations, especially for LDM, Stable Diffusion, latent diffusion, text-to-image.
+     Link: https://arxiv.org/abs/2112.10752
+  4. DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2602.16968
+  5. Dynamic Chunking Diffusion Transformer (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.06351
+  6. Enhancing Frequency Forgery Clues for Diffusion-Generated Image Detection (2025)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2511.00429
+  7. Isokinetic Flow Matching for Pathwise Straightening of Generative Flows (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on flow, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for flow, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2604.04491
+  8. BinaryAttention: One-Bit QK-Attention for Vision and Diffusion Transformers (2026)
+     Category: Diffusion Foundations
+     Core idea: This paper contributes to diffusion-model foundations, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion-model foundations, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.09582
+
+Example 6
+--------------------------------------------------------
+Query: Recommend diffusion distillation papers
+Intent: search
+Router: Diffusion Distillation
+Hint: Focused category: Diffusion Distillation.
+Results:
+  1. Efficient Diffusion Distillation via Embedding Loss (2026)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion distillation, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2604.22379
+  2. Learnability-Guided Diffusion for Dataset Distillation (2026)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on data, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion distillation, especially for data, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2604.00519
+  3. Taming Diffusion for Dataset Distillation with High Representativeness (2025)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on data, Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion distillation, especially for data, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2505.18399
+  4. DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression (2026)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion distillation, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.13162
+  5. IMS3: Breaking Distributional Aggregation in Diffusion-Based Dataset Distillation (2026)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on data, Hugging Face Papers.
+     Why read: Read it as a 2026 reference for diffusion distillation, especially for data, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2603.13960
+  6. Plug-and-Play Diffusion Distillation (2024)
+     Category: Diffusion Distillation
+     Core idea: This paper contributes to diffusion distillation, with a focus on training-free, Hugging Face Papers.
+     Why read: Read it as a 2024 reference for diffusion distillation, especially for training-free, Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2406.01954
+
+Example 7
+--------------------------------------------------------
+Query: Find related work on DeepCache TeaCache and FasterCache
+Intent: search
+Router: Diffusion Cache / Reuse
+Hint: Focused category: Diffusion Cache / Reuse.
+Results:
+  1. DeepCache: Accelerating Diffusion Models for Free (2023)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on DeepCache, feature cache, training-free, U-Net.
+     Why read: Read it as a 2023 reference for diffusion cache and feature reuse, especially for DeepCache, feature cache, training-free, U-Net.
+     Link: https://arxiv.org/abs/2312.00858
+  2. FasterCache: Training-Free Video Diffusion Model Acceleration with High Quality (2024)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on FasterCache, video diffusion, feature reuse, training-free.
+     Why read: Read it as a 2024 reference for diffusion cache and feature reuse, especially for FasterCache, video diffusion, feature reuse, training-free.
+     Link: https://arxiv.org/search/;query=FasterCache+Training-Free+Video+Diffusion+Model+Acceleration&searchtype=all
+  3. TeaCache: Timestep Embedding Tells Diffusion Transformer Caching (2024)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on TeaCache, timestep embedding, DiT cache, training-free acceleration.
+     Why read: Read it as a 2024 reference for diffusion cache and feature reuse, especially for TeaCache, timestep embedding, DiT cache, training-free acceleration.
+     Link: https://arxiv.org/search/;query=TeaCache+Timestep+Embedding+Tells+Diffusion+Transformer+Caching&searchtype=all
+  4. LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models (2026)
+     Category: Diffusion Cache / Reuse
+     Core idea: We demonstrate that in knowledge distillation for diffusion models, the teacher network’s highly complex denoising process—stemming from its substantially larger capacity—poses a significant challenge for the student model to faithfully mimic.
+     Why read: Read it as a 2026 reference for diffusion cache and feature reuse, especially for alignment, theory, CVPR 2026. (venue/source: CVPR 2026; source: CVPR 2026 official virtual data)
+     Link: https://cvpr.thecvf.com/virtual/2026/poster/38890
+  5. Cached Adaptive Token Merging: Dynamic Token Reduction and Redundant Computation Elimination in Diffusion Model (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: Diffusion models have emerged as a promising approach for generating high-quality, high-dimensional images.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Security token, Reduction (mathematics), Computer science, Cache. (venue/source: arXiv (Cornell University); source: OpenAlex)
+     Link: http://arxiv.org/abs/2501.00946
+  6. DualFast: Dual-Speedup Framework for Fast Sampling of Diffusion Models (2025)
+     Category: Diffusion Cache / Reuse
+     Core idea: This paper contributes to diffusion cache and feature reuse, with a focus on Hugging Face Papers.
+     Why read: Read it as a 2025 reference for diffusion cache and feature reuse, especially for Hugging Face Papers. (venue/source: Hugging Face Papers; source: Hugging Face Papers)
+     Link: https://arxiv.org/abs/2506.13058
+
+Example 8
+--------------------------------------------------------
+Query: How should I read MeanFlow consistency model and shortcut model papers
+Intent: search
+Router: One-step / Few-step Diffusion, Diffusion Solver / Scheduler
+Hint: Focused category: One-step / Few-step Diffusion, Diffusion Solver / Scheduler.
+Results:
+  1. Shortcutting Pre-trained Flow Matching Diffusion Models is Almost Free Lunch (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: We present an ultra-efficient post-training method for shortcutting large-scale pre-trained flow matching diffusion models into efficient few-step samplers, enabled by novel velocity field self-distillation. While shortc...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2510.17858v1
+  2. High-Order Matching for One-Step Shortcut Diffusion Models (2025)
+     Category: Diffusion Solver / Scheduler
+     Core idea: One-step shortcut diffusion models [Frans, Hafner, Levine and Abbeel, ICLR 2025] have shown potential in vision generation, but their reliance on first-order trajectory supervision is fundamentally limited. The Shortcut ...
+     Why read: Read it as a 2025 reference for diffusion solvers and schedulers, especially for MeanFlow, Shortcut, Flow matching, Solver.
+     Link: http://arxiv.org/abs/2502.00688v1
+  3. Score Distillation of Flow Matching Models (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: Diffusion models achieve high-quality image generation but are limited by slow iterative sampling. Distillation methods alleviate this by enabling one- or few-step generation. Flow matching, originally introduced as a di...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2509.25127v2
+  4. TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: Recent advances in large multi-modal generative models have demonstrated impressive capabilities in multi-modal generation, including image and video generation. These models are typically built upon multi-step framework...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2512.05150v2
+  5. Elucidating Rectified Flow with Deterministic Sampler: Polynomial Discretization Complexity for Multi and One-step Models (2025)
+     Category: Diffusion Solver / Scheduler
+     Core idea: Recently, rectified flow (RF)-based models have achieved state-of-the-art performance in many areas for both the multi-step and one-step generation. However, only a few theoretical works analyze the discretization comple...
+     Why read: Read it as a 2025 reference for diffusion solvers and schedulers, especially for MeanFlow, Shortcut, Flow matching, Solver.
+     Link: http://arxiv.org/abs/2508.08735v1
+  6. On the Design of One-step Diffusion via Shortcutting Flow Paths (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: Recent advances in few-step diffusion models have demonstrated their efficiency and effectiveness by shortcutting the probabilistic paths of diffusion models, especially in training one-step diffusion models from scratch...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2512.11831v5
+  7. Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis (2025)
+     Category: One-step / Few-step Diffusion
+     Core idea: Distribution Matching Distillation (DMD) is a promising score distillation technique that compresses pre-trained teacher diffusion models into efficient one-step or multi-step student generators. Nevertheless, its relian...
+     Why read: Read it as a 2025 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2507.18569v1
+  8. Discrete Meanflow Training Curriculum (2026)
+     Category: One-step / Few-step Diffusion
+     Core idea: Flow-based image generative models exhibit stable training and produce high quality samples when using multi-step sampling procedures. One-step generative models can produce high quality image samples but can be difficul...
+     Why read: Read it as a 2026 reference for one-step and few-step diffusion, especially for one step, MeanFlow, Shortcut, Consistency.
+     Link: http://arxiv.org/abs/2604.08837v1
